@@ -1,0 +1,11 @@
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\bin\Debug\net10.0\Lab10Library.deps.json
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\bin\Debug\net10.0\Lab10Library.dll
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\bin\Debug\net10.0\Lab10Library.pdb
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.AssemblyInfoInputs.cache
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.AssemblyInfo.cs
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.csproj.CoreCompileInputs.cache
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.dll
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\refint\Lab10Library.dll
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\Lab10Library.pdb
+C:\Users\plotn\OneDrive\Desktop\lab10\Lab10Library\obj\Debug\net10.0\ref\Lab10Library.dll
